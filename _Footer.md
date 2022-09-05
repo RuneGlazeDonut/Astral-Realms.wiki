@@ -1,0 +1,1 @@
+&copy; Astral Realms, 2022
